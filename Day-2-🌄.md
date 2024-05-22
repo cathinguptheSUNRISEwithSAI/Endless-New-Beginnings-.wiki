@@ -1,5 +1,6 @@
 It's a new day. Yesterday's failure is redeemed at sunrise.
-Todd Stocker
+
+-Todd Stocker
 
 ![1000004661](https://github.com/cathinguptheSUNRISEwithSAI/Endless-New-Beginnings-/assets/170195549/aea3e254-0681-4ef0-bbec-24ff84c12ca4)
 ![1000004662](https://github.com/cathinguptheSUNRISEwithSAI/Endless-New-Beginnings-/assets/170195549/39a33c4f-3243-4c2e-9720-22a1c9eaf7bd)
